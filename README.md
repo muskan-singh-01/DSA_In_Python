@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0015-3sum) |
 | [0344-reverse-string](https://github.com/Rohini2309/DSA_In_Python/tree/master/0344-reverse-string) |
+| [0680-valid-palindrome-ii](https://github.com/Rohini2309/DSA_In_Python/tree/master/0680-valid-palindrome-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -112,4 +113,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/Rohini2309/DSA_In_Python/tree/master/0344-reverse-string) |
+| [0680-valid-palindrome-ii](https://github.com/Rohini2309/DSA_In_Python/tree/master/0680-valid-palindrome-ii) |
+## Greedy
+|  |
+| ------- |
+| [0680-valid-palindrome-ii](https://github.com/Rohini2309/DSA_In_Python/tree/master/0680-valid-palindrome-ii) |
 <!---LeetCode Topics End-->

@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/Rohini2309/DSA_In_Python/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0015-3sum) |
 | [0053-maximum-subarray](https://github.com/Rohini2309/DSA_In_Python/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Rohini2309/DSA_In_Python/tree/master/0118-pascals-triangle) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Rohini2309/DSA_In_Python/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0015-3sum) |
 | [0283-move-zeroes](https://github.com/Rohini2309/DSA_In_Python/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Rohini2309/DSA_In_Python/tree/master/0344-reverse-string) |
@@ -137,5 +139,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Rohini2309/DSA_In_Python/tree/master/0011-container-with-most-water) |
 | [0680-valid-palindrome-ii](https://github.com/Rohini2309/DSA_In_Python/tree/master/0680-valid-palindrome-ii) |
 <!---LeetCode Topics End-->

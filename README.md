@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Rohini2309/DSA_In_Python/tree/master/1004-max-consecutive-ones-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Rohini2309/DSA_In_Python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1314-matrix-block-sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/1314-matrix-block-sum) |
+| [1672-richest-customer-wealth](https://github.com/Rohini2309/DSA_In_Python/tree/master/1672-richest-customer-wealth) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Rohini2309/DSA_In_Python/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Rohini2309/DSA_In_Python/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Two Pointers
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1314-matrix-block-sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/1314-matrix-block-sum) |
+| [1672-richest-customer-wealth](https://github.com/Rohini2309/DSA_In_Python/tree/master/1672-richest-customer-wealth) |
 ## Pigeonhole Principle
 |  |
 | ------- |

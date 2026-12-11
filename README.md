@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Rohini2309/DSA_In_Python/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0015-3sum) |
+| [0035-search-insert-position](https://github.com/Rohini2309/DSA_In_Python/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Rohini2309/DSA_In_Python/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Rohini2309/DSA_In_Python/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/Rohini2309/DSA_In_Python/tree/master/0152-maximum-product-subarray) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Rohini2309/DSA_In_Python/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/Rohini2309/DSA_In_Python/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Rohini2309/DSA_In_Python/tree/master/0713-subarray-product-less-than-k) |

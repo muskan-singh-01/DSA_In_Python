@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/Rohini2309/DSA_In_Python/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0209-minimum-size-subarray-sum) |
+| [0374-guess-number-higher-or-lower](https://github.com/Rohini2309/DSA_In_Python/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/Rohini2309/DSA_In_Python/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Rohini2309/DSA_In_Python/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Rohini2309/DSA_In_Python/tree/master/1004-max-consecutive-ones-iii) |
@@ -149,4 +150,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Rohini2309/DSA_In_Python/tree/master/0011-container-with-most-water) |
 | [0680-valid-palindrome-ii](https://github.com/Rohini2309/DSA_In_Python/tree/master/0680-valid-palindrome-ii) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/Rohini2309/DSA_In_Python/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->

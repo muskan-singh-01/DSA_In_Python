@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Rohini2309/DSA_In_Python/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/Rohini2309/DSA_In_Python/tree/master/0069-sqrtx) |
 | [0523-continuous-subarray-sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0523-continuous-subarray-sum) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Rohini2309/DSA_In_Python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Array
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Rohini2309/DSA_In_Python/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Rohini2309/DSA_In_Python/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/Rohini2309/DSA_In_Python/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Rohini2309/DSA_In_Python/tree/master/0374-guess-number-higher-or-lower) |
@@ -156,4 +158,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0278-first-bad-version](https://github.com/Rohini2309/DSA_In_Python/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Rohini2309/DSA_In_Python/tree/master/0374-guess-number-higher-or-lower) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Rohini2309/DSA_In_Python/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->

@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Rohini2309/DSA_In_Python/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/Rohini2309/DSA_In_Python/tree/master/0283-move-zeroes) |
+| [0414-third-maximum-number](https://github.com/Rohini2309/DSA_In_Python/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Rohini2309/DSA_In_Python/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Rohini2309/DSA_In_Python/tree/master/0560-subarray-sum-equals-k) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0015-3sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0215-kth-largest-element-in-an-array) |
+| [0414-third-maximum-number](https://github.com/Rohini2309/DSA_In_Python/tree/master/0414-third-maximum-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |

@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/Rohini2309/DSA_In_Python/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Rohini2309/DSA_In_Python/tree/master/0724-find-pivot-index) |
 | [0875-koko-eating-bananas](https://github.com/Rohini2309/DSA_In_Python/tree/master/0875-koko-eating-bananas) |
+| [0912-sort-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Rohini2309/DSA_In_Python/tree/master/0918-maximum-sum-circular-subarray) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Rohini2309/DSA_In_Python/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0977-squares-of-a-sorted-array) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0147-insertion-sort-list](https://github.com/Rohini2309/DSA_In_Python/tree/master/0147-insertion-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0414-third-maximum-number](https://github.com/Rohini2309/DSA_In_Python/tree/master/0414-third-maximum-number) |
+| [0912-sort-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0239-sliding-window-maximum) |
+| [0912-sort-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0912-sort-an-array) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -141,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Rohini2309/DSA_In_Python/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0215-kth-largest-element-in-an-array) |
+| [0912-sort-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Rohini2309/DSA_In_Python/tree/master/0918-maximum-sum-circular-subarray) |
 ## Dynamic Programming
 |  |
@@ -182,4 +186,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0147-insertion-sort-list](https://github.com/Rohini2309/DSA_In_Python/tree/master/0147-insertion-sort-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->

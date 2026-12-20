@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Rohini2309/DSA_In_Python/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Rohini2309/DSA_In_Python/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Rohini2309/DSA_In_Python/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Rohini2309/DSA_In_Python/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/Rohini2309/DSA_In_Python/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0209-minimum-size-subarray-sum) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Rohini2309/DSA_In_Python/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Rohini2309/DSA_In_Python/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/Rohini2309/DSA_In_Python/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Rohini2309/DSA_In_Python/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/Rohini2309/DSA_In_Python/tree/master/0567-permutation-in-string) |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Rohini2309/DSA_In_Python/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/Rohini2309/DSA_In_Python/tree/master/0147-insertion-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0414-third-maximum-number](https://github.com/Rohini2309/DSA_In_Python/tree/master/0414-third-maximum-number) |

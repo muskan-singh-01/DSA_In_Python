@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Rohini2309/DSA_In_Python/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/Rohini2309/DSA_In_Python/tree/master/1004-max-consecutive-ones-iii) |
+| [1046-last-stone-weight](https://github.com/Rohini2309/DSA_In_Python/tree/master/1046-last-stone-weight) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Rohini2309/DSA_In_Python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1314-matrix-block-sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/1314-matrix-block-sum) |
 | [1672-richest-customer-wealth](https://github.com/Rohini2309/DSA_In_Python/tree/master/1672-richest-customer-wealth) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0239-sliding-window-maximum) |
 | [0912-sort-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0912-sort-an-array) |
+| [1046-last-stone-weight](https://github.com/Rohini2309/DSA_In_Python/tree/master/1046-last-stone-weight) |
 ## Monotonic Queue
 |  |
 | ------- |

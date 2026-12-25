@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Rohini2309/DSA_In_Python/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Rohini2309/DSA_In_Python/tree/master/0560-subarray-sum-equals-k) |
+| [0621-task-scheduler](https://github.com/Rohini2309/DSA_In_Python/tree/master/0621-task-scheduler) |
 | [0704-binary-search](https://github.com/Rohini2309/DSA_In_Python/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Rohini2309/DSA_In_Python/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Rohini2309/DSA_In_Python/tree/master/0724-find-pivot-index) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/Rohini2309/DSA_In_Python/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0414-third-maximum-number](https://github.com/Rohini2309/DSA_In_Python/tree/master/0414-third-maximum-number) |
+| [0621-task-scheduler](https://github.com/Rohini2309/DSA_In_Python/tree/master/0621-task-scheduler) |
 | [0912-sort-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Rohini2309/DSA_In_Python/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Rohini2309/DSA_In_Python/tree/master/0567-permutation-in-string) |
+| [0621-task-scheduler](https://github.com/Rohini2309/DSA_In_Python/tree/master/0621-task-scheduler) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Rohini2309/DSA_In_Python/tree/master/0974-subarray-sums-divisible-by-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Rohini2309/DSA_In_Python/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Sliding Window
@@ -129,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/Rohini2309/DSA_In_Python/tree/master/0239-sliding-window-maximum) |
+| [0621-task-scheduler](https://github.com/Rohini2309/DSA_In_Python/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Rohini2309/DSA_In_Python/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0912-sort-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/Rohini2309/DSA_In_Python/tree/master/1046-last-stone-weight) |
@@ -180,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Rohini2309/DSA_In_Python/tree/master/0011-container-with-most-water) |
+| [0621-task-scheduler](https://github.com/Rohini2309/DSA_In_Python/tree/master/0621-task-scheduler) |
 | [0680-valid-palindrome-ii](https://github.com/Rohini2309/DSA_In_Python/tree/master/0680-valid-palindrome-ii) |
 ## Interactive
 |  |
@@ -215,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/Rohini2309/DSA_In_Python/tree/master/0621-task-scheduler) |
 | [0912-sort-an-array](https://github.com/Rohini2309/DSA_In_Python/tree/master/0912-sort-an-array) |
 ## Quicksort
 |  |

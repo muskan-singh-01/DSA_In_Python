@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Rohini2309/DSA_In_Python/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/Rohini2309/DSA_In_Python/tree/master/0020-valid-parentheses) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Rohini2309/DSA_In_Python/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/Rohini2309/DSA_In_Python/tree/master/0076-minimum-window-substring) |
 | [0344-reverse-string](https://github.com/Rohini2309/DSA_In_Python/tree/master/0344-reverse-string) |
@@ -250,4 +251,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Rohini2309/DSA_In_Python/tree/master/0703-kth-largest-element-in-a-stream) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Rohini2309/DSA_In_Python/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Rohini2309/DSA_In_Python/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
